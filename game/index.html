@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clash Arena — Two-Player Fighting Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>CLASH ARENA</h1>
+  <p>Two fighters. One keyboard. Best of three rounds.</p>
+</header>
+<div id="hud">
+  <div class="side">
+    <label>KOBALT &mdash; P1 (red)</label>
+    <div class="bar hp"><div id="hp1"></div></div>
+    <div class="bar meter"><div id="meter1"></div></div>
+    <div id="win1" class="wins"></div>
+  </div>
+  <div id="center">
+    <div id="timer">60</div>
+    <div id="round">ROUND 1</div>
+    <div id="msg">Press ENTER to fight!</div>
+  </div>
+  <div class="side right">
+    <label>ZARA &mdash; P2 (blue)</label>
+    <div class="bar hp"><div id="hp2"></div></div>
+    <div class="bar meter"><div id="meter2"></div></div>
+    <div id="win2" class="wins"></div>
+  </div>
+</div>
+<canvas id="c" width="960" height="420"></canvas>
+<section class="controls">
+  <div>
+    <h3>Player 1 — Kobalt</h3>
+    <p>Move A / D &nbsp; Jump W &nbsp; Block &amp; crouch S<br>
+    Punch (short reach) F &nbsp; Kick (long reach) G &nbsp; Special H — Sunburst Surge, costs 50 meter</p>
+  </div>
+  <div>
+    <h3>Player 2 — Zara</h3>
+    <p>Move &#8592; / &#8594; &nbsp; Jump &#8593; &nbsp; Block &amp; crouch &#8595;<br>
+    Punch (short reach) K &nbsp; Kick (long reach) L &nbsp; Special ; — Sunburst Surge, costs 50 meter</p>
+  </div>
+</section>
+<p class="foot">Blocking halves damage &bull; landed hits build meter &bull; a round ends on a K.O. or when the 60-second clock dies &bull; first to 2 rounds wins &bull; ENTER or a click starts and restarts</p>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

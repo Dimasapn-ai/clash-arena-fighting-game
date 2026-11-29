@@ -1,0 +1,51 @@
+/* Clash Arena page chrome: dark room around the sunset stage. */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 18px 12px 28px;
+  background: #14101f;
+  color: #f4f1ea;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  text-align: center;
+}
+header h1 { margin: 0; letter-spacing: 4px; color: #ffd23f; }
+header p { margin: 4px 0 14px; color: #bdb6cc; }
+#hud {
+  display: flex; gap: 14px; align-items: flex-start;
+  max-width: 960px; margin: 0 auto 10px;
+}
+#hud .side { flex: 1; text-align: left; }
+#hud .side.right { text-align: right; }
+#hud label { font-weight: 700; font-size: 13px; letter-spacing: 1px; }
+.bar {
+  height: 18px; margin-top: 4px;
+  background: #2c2739; border: 2px solid #0b0817; border-radius: 4px;
+  overflow: hidden;
+}
+.bar > div { height: 100%; width: 100%; transition: width 120ms linear; }
+#hp1 { background: linear-gradient(#ff6b81, #d7263d); }
+#hp2 { background: linear-gradient(#7aa2ff, #2657d6); float: right; }
+.bar.meter { height: 8px; }
+#meter1, #meter2 { background: #ffd23f; width: 0; }
+#meter2 { float: right; }
+.wins { color: #ffd23f; font-size: 18px; min-height: 22px; }
+#center { width: 190px; }
+#timer { font-size: 34px; font-weight: 800; color: #ffd23f; line-height: 1; }
+#round { font-weight: 700; letter-spacing: 2px; margin-top: 2px; }
+#msg { color: #ffe9a8; font-size: 13px; margin-top: 4px; min-height: 32px; }
+canvas {
+  display: block; margin: 0 auto;
+  max-width: 100%; height: auto;
+  border: 3px solid #0b0817; border-radius: 6px;
+  background: #2b1055;
+}
+.controls {
+  display: flex; gap: 14px; justify-content: center; flex-wrap: wrap;
+  max-width: 960px; margin: 14px auto 0; text-align: left;
+}
+.controls > div {
+  flex: 1 1 320px; background: #1e1930; border-radius: 6px; padding: 10px 14px;
+}
+.controls h3 { margin: 0 0 6px; color: #ffd23f; }
+.controls p { margin: 0; line-height: 1.5; color: #d8d2e4; }
+.foot { color: #8f88a3; font-size: 13px; }
